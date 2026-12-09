@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0lsw3r-3x1427.js"
+3:I[84834,["$2"],"Nav"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+15:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/21l1umfr2g9zz.css","style"]
+8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap max-w-[56rem] py-32","children":[["$","p",null,{"className":"meta","children":"Error 404"}],["$","h1",null,{"className":"display mt-3 text-[clamp(3rem,8vw,5.5rem)]","children":"That page doesn't exist."}],["$","$L6",null,{"href":"/","className":"btn btn--ink mt-8","children":"Go to the home page"}]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/21l1umfr2g9zz.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0lsw3r-3x1427.js","async":true}]],["$","html",null,{"lang":"en","className":"iX1fDW_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"name":"color-scheme","content":"light dark"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var s=localStorage.getItem('theme');var d=s?s==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.classList.toggle('dark',d)}catch(e){}})()"}}]]}],["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[100] focus:bg-ink focus:px-4 focus:py-2 focus:text-white","children":"Skip to content"}],["$","$L3",null,{}],["$","main",null,{"id":"main","className":"pb-14 lg:pb-0","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"wrap max-w-[56rem] py-32","children":[["$","p",null,{"className":"meta","children":"Error 404"}],["$","h1",null,{"className":"display mt-3 text-[clamp(3rem,8vw,5.5rem)]","children":"That page doesn't exist."}],["$","$L6",null,{"href":"/","className":"btn btn--ink mt-8","children":"Go to the home page"}]]}],[]]}]}]]}]]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b2a24","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0b2a24","media":"(prefers-color-scheme: dark)"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Saif Ur Rehman — Full-stack developer"}],["$","meta","1",{"name":"description","content":"Selected work and experience of Saif Ur Rehman, a full-stack developer in Karachi, Pakistan."}],["$","meta","2",{"property":"og:title","content":"Saif Ur Rehman — Full-stack developer"}],["$","meta","3",{"property":"og:description","content":"Websites, apps and desktop software. Selected work and experience."}],["$","meta","4",{"property":"og:type","content":"website"}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"Saif Ur Rehman — Full-stack developer"}],["$","meta","7",{"name":"twitter:description","content":"Websites, apps and desktop software. Selected work and experience."}],["$","link","8",{"rel":"icon","href":"/icon.svg?icon.0mejy450ifkj3.svg","sizes":"any","type":"image/svg+xml"}],["$","$L15","9",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$8"}},"u":"$@17","b":"33Z82Tro3RGSNcFEQQMTR"}
+f:null
+8:300
+17:true
+8:C
+a:"$undefined"
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"

@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://saif-ur-rehmaan.github.io/sitemap.xml

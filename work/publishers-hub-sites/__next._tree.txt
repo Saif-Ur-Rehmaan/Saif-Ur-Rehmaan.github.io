@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/21l1umfr2g9zz.css","style"]
+:HL["/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"publishers-hub-sites","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"work","h":262240,"c":"$Q2"}]]
+0:{"b":"33Z82Tro3RGSNcFEQQMTR","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
